@@ -65,7 +65,7 @@ plotMSDEnergyPlot(Results, Main = "Pincipal Circle", Cex.Main = 1)
 
 to produce
 
-[[/images/circle/AccCompCirc.png|alt=Accuracy Complexity plot]]
+[[images/circle/AccCompCirc.png|alt=Accuracy Complexity plot]]
 
 and
 
