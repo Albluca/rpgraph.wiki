@@ -67,6 +67,9 @@ to produce
 
 [[images/circle/AccCompCirc.png|alt=Accuracy Complexity plot]]
 
+![](images/circle/AccCompCirc.png)
+
+
 and
 
 ```{r, fig.height=5, fig.width=5}
