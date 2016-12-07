@@ -61,22 +61,3 @@ By defaut, the principal graph is constructed from an empty set of nodes. Howeve
 The points a set of points can be projected on the principal graph with the same number of dimensions in two different ways. Using `TaxonList` it is possible to obtains a list of points associated with each node of the graph, while using `projectPoints` is it possible to project the points on the edges. Note that, expecially in high dimensional spaces, it is possible tha a point is projected on an nodes instead of an edge. More details on this will be available in future updates.
 
 Once the points have been projected on the edges, it is possible to order them on a path using the fucntion `OrderOnPath`. This allows for the derivation of a *pseudo time* across the points.
-
-Examples
---------
-
-The package contains a few example datasets that can be used to test its functionalities.
-
-Specific documents describe the derivation of [principal curves](doc/curve.md), [pringipal circles](doc/circle.md), and [principal trees](Principal-trees).
-
-A tutorial on the step-by-step derivation of a graph is [available](doc/step.md).
-
-A few examples describing how the different topologies can be combined are [available as well](doc/mix.md).
-
-While the defail construction parameters are often ok, it is also possible to change the behaviour of the java functions as documented [here](doc/javapar.md)
-
-
-Biological applications
------------------------
-
-The package will provide functions that can be used to study biological processes with principal graphs. An interface to study cell cycle is currently being tested and will be available soon.
