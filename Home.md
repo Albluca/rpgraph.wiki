@@ -67,7 +67,7 @@ Examples
 
 The package contains a few example datasets that can be used to test its functionalities.
 
-Specific documents describe the derivation of [principal curves](doc/curve.md), [pringipal circles](doc/circle.md), and [principal trees](doc/tree.md).
+Specific documents describe the derivation of [principal curves](doc/curve.md), [pringipal circles](doc/circle.md), and [principal trees](Principal-trees).
 
 A tutorial on the step-by-step derivation of a graph is [available](doc/step.md).
 
